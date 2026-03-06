@@ -1,0 +1,47 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.naglow{
+    color: white;
+    padding: 10px;
+    background-color: maroon;
+}
+.lewy, .prawy{
+    float: left;
+    height: 500px;
+    width: 50%;
+    
+}
+
+.lewy{
+    background-color: lightsalmon;
+}
+
+.prawy{
+    background-color: darksalmon;
+}
+
+h1,
+h2,
+h3{
+    text-align: center;
+}
+button{
+    background-color: maroon;
+    color: white;
+    margin-left: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+}
+
+button:hover{
+    background-color: white;
+    color: maroon;
+}
+
+.autor{
+    background-color: maroon;
+    color: white;
+    padding: 10px;
+}

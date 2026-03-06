@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zgłoszenia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="naglow">
+        <h1>Zgłoszenia wydarzeń</h1>
+    </div>
+    <div class="lewy">
+        <h2>Personel</h2>
+        <label>
+            <input type="radio" name="rola" value="policjant">Policjant</input>
+        </label>
+        <label>
+            <input type="radio" name="rola" value="ratownik">Ratownik</input>
+        </label>
+        <button>Pokaz</button>
+        <table>
+            <ol></ol>
+        </table>
+    </div>
+    <div class="prawy">
+        <h2>Nowe zgłoszenia</h2>
+        <ol></ol>
+        <form method="post">
+            <label for="osoba">Wybierz id osoby z listy</label>
+            <input type="number" name="osoba" id="osoba">
+            <button type="submit">Dodaj zgłoszenie</button>
+        </form>
+    </div>
+    <div class="autor">
+        <p>Stronę wykonal:Oleksandr Zhelieznov</p>
+    </div>
+</body>
+
+</html>
